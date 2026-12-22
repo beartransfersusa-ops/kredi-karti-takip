@@ -99,37 +99,37 @@ her ödeme, 2 gün önce ve ödeme günü sabahı hatırlatmayla takvimine düş
 ## Yaklaşan Ödemeler
 
 <!-- ODEMELER:BASLANGIC -->
-_Son güncelleme: 21 Aralık 2026 Pazartesi_
+_Son güncelleme: 22 Aralık 2026 Salı_
 
 | Kart | Banka | Kesim tarihi | Son ödeme tarihi | Kalan | Not |
 |------|-------|--------------|------------------|:-----:|-----|
-| **Enpara** | Enpara (QNB) | 12 Aralık 2026 Cumartesi | **22 Aralık 2026 Salı** | 🟠 Yarın | — |
-| **Business** | İş Bankası | 23 Aralık 2026 Çarşamba | **28 Aralık 2026 Pazartesi** | 7 gün | — |
-| **Paraf** | Halkbank | 30 Aralık 2026 Çarşamba | **4 Ocak 2027 Pazartesi** | 14 gün | — |
-| **Wings Business** | Akbank | 27 Aralık 2026 Pazar | **4 Ocak 2027 Pazartesi** | 14 gün | ↪️ 1 Ocak: Yılbaşı; 2 Ocak: hafta sonu (Cumartesi); 3 Ocak: hafta sonu (Pazar) · ℹ️ Akbank kesim tarihini kaydırıyor; son ödeme ayın 1'i baz alınır (hafta sonu/tatilde sonraki iş günü). Ara sıra uygulamadan doğrula. |
-| **World** | Yapı Kredi | 22 Aralık 2026 Salı | **4 Ocak 2027 Pazartesi** | 14 gün | ↪️ 1 Ocak: Yılbaşı; 2 Ocak: hafta sonu (Cumartesi); 3 Ocak: hafta sonu (Pazar) |
-| **Axess Platinum** | Akbank | 26 Aralık 2026 Cumartesi | **5 Ocak 2027 Salı** | 15 gün | — |
-| **Bonus Business** | Garanti BBVA | 7 Ocak 2027 Perşembe | **12 Ocak 2027 Salı** | 22 gün | — |
-| **Fix** | QNB | 2 Ocak 2027 Cumartesi | **12 Ocak 2027 Salı** | 22 gün | — |
-| **GO** | QNB | 3 Ocak 2027 Pazar | **13 Ocak 2027 Çarşamba** | 23 gün | — |
-| **Bonus Dijital** | Garanti BBVA | 6 Ocak 2027 Çarşamba | **18 Ocak 2027 Pazartesi** | 28 gün | ↪️ 16 Ocak: hafta sonu (Cumartesi); 17 Ocak: hafta sonu (Pazar) |
-| **Gold** | DenizBank | 7 Ocak 2027 Perşembe | **18 Ocak 2027 Pazartesi** | 28 gün | ↪️ 17 Ocak: hafta sonu (Pazar) |
-| **Troy** | İş Bankası | 8 Ocak 2027 Cuma | **18 Ocak 2027 Pazartesi** | 28 gün | — |
-| **Enpara** | Enpara (QNB) | 12 Ocak 2027 Salı | **22 Ocak 2027 Cuma** | 32 gün | — |
-| **Business** | İş Bankası | 23 Ocak 2027 Cumartesi | **28 Ocak 2027 Perşembe** | 38 gün | — |
-| **Wings Business** | Akbank | 27 Ocak 2027 Çarşamba | **1 Şubat 2027 Pazartesi** | 42 gün | ℹ️ Akbank kesim tarihini kaydırıyor; son ödeme ayın 1'i baz alınır (hafta sonu/tatilde sonraki iş günü). Ara sıra uygulamadan doğrula. |
-| **World** | Yapı Kredi | 22 Ocak 2027 Cuma | **1 Şubat 2027 Pazartesi** | 42 gün | — |
-| **Paraf** | Halkbank | 30 Ocak 2027 Cumartesi | **4 Şubat 2027 Perşembe** | 45 gün | — |
-| **Axess Platinum** | Akbank | 26 Ocak 2027 Salı | **5 Şubat 2027 Cuma** | 46 gün | — |
-| **Bonus Business** | Garanti BBVA | 7 Şubat 2027 Pazar | **12 Şubat 2027 Cuma** | 53 gün | — |
-| **Fix** | QNB | 2 Şubat 2027 Salı | **12 Şubat 2027 Cuma** | 53 gün | — |
-| **GO** | QNB | 3 Şubat 2027 Çarşamba | **15 Şubat 2027 Pazartesi** | 56 gün | ↪️ 13 Şubat: hafta sonu (Cumartesi); 14 Şubat: hafta sonu (Pazar) |
-| **Bonus Dijital** | Garanti BBVA | 6 Şubat 2027 Cumartesi | **16 Şubat 2027 Salı** | 57 gün | — |
-| **Gold** | DenizBank | 7 Şubat 2027 Pazar | **17 Şubat 2027 Çarşamba** | 58 gün | — |
-| **Troy** | İş Bankası | 8 Şubat 2027 Pazartesi | **18 Şubat 2027 Perşembe** | 59 gün | — |
-| **Enpara** | Enpara (QNB) | 12 Şubat 2027 Cuma | **22 Şubat 2027 Pazartesi** | 63 gün | — |
-| **Business** | İş Bankası | 23 Şubat 2027 Salı | **1 Mart 2027 Pazartesi** | 70 gün | ↪️ 28 Şubat: hafta sonu (Pazar) |
-| **Wings Business** | Akbank | 24 Şubat 2027 Çarşamba | **1 Mart 2027 Pazartesi** | 70 gün | ℹ️ Akbank kesim tarihini kaydırıyor; son ödeme ayın 1'i baz alınır (hafta sonu/tatilde sonraki iş günü). Ara sıra uygulamadan doğrula. |
-| **World** | Yapı Kredi | 22 Şubat 2027 Pazartesi | **4 Mart 2027 Perşembe** | 73 gün | — |
-| **Paraf** | Halkbank | 28 Şubat 2027 Pazar | **5 Mart 2027 Cuma** | 74 gün | — |
+| **Enpara** | Enpara (QNB) | 12 Aralık 2026 Cumartesi | **22 Aralık 2026 Salı** | 🔴 Bugün | — |
+| **Business** | İş Bankası | 23 Aralık 2026 Çarşamba | **28 Aralık 2026 Pazartesi** | 6 gün | — |
+| **Paraf** | Halkbank | 30 Aralık 2026 Çarşamba | **4 Ocak 2027 Pazartesi** | 13 gün | — |
+| **Wings Business** | Akbank | 27 Aralık 2026 Pazar | **4 Ocak 2027 Pazartesi** | 13 gün | ↪️ 1 Ocak: Yılbaşı; 2 Ocak: hafta sonu (Cumartesi); 3 Ocak: hafta sonu (Pazar) · ℹ️ Akbank kesim tarihini kaydırıyor; son ödeme ayın 1'i baz alınır (hafta sonu/tatilde sonraki iş günü). Ara sıra uygulamadan doğrula. |
+| **World** | Yapı Kredi | 22 Aralık 2026 Salı | **4 Ocak 2027 Pazartesi** | 13 gün | ↪️ 1 Ocak: Yılbaşı; 2 Ocak: hafta sonu (Cumartesi); 3 Ocak: hafta sonu (Pazar) |
+| **Axess Platinum** | Akbank | 26 Aralık 2026 Cumartesi | **5 Ocak 2027 Salı** | 14 gün | — |
+| **Bonus Business** | Garanti BBVA | 7 Ocak 2027 Perşembe | **12 Ocak 2027 Salı** | 21 gün | — |
+| **Fix** | QNB | 2 Ocak 2027 Cumartesi | **12 Ocak 2027 Salı** | 21 gün | — |
+| **GO** | QNB | 3 Ocak 2027 Pazar | **13 Ocak 2027 Çarşamba** | 22 gün | — |
+| **Bonus Dijital** | Garanti BBVA | 6 Ocak 2027 Çarşamba | **18 Ocak 2027 Pazartesi** | 27 gün | ↪️ 16 Ocak: hafta sonu (Cumartesi); 17 Ocak: hafta sonu (Pazar) |
+| **Gold** | DenizBank | 7 Ocak 2027 Perşembe | **18 Ocak 2027 Pazartesi** | 27 gün | ↪️ 17 Ocak: hafta sonu (Pazar) |
+| **Troy** | İş Bankası | 8 Ocak 2027 Cuma | **18 Ocak 2027 Pazartesi** | 27 gün | — |
+| **Enpara** | Enpara (QNB) | 12 Ocak 2027 Salı | **22 Ocak 2027 Cuma** | 31 gün | — |
+| **Business** | İş Bankası | 23 Ocak 2027 Cumartesi | **28 Ocak 2027 Perşembe** | 37 gün | — |
+| **Wings Business** | Akbank | 27 Ocak 2027 Çarşamba | **1 Şubat 2027 Pazartesi** | 41 gün | ℹ️ Akbank kesim tarihini kaydırıyor; son ödeme ayın 1'i baz alınır (hafta sonu/tatilde sonraki iş günü). Ara sıra uygulamadan doğrula. |
+| **World** | Yapı Kredi | 22 Ocak 2027 Cuma | **1 Şubat 2027 Pazartesi** | 41 gün | — |
+| **Paraf** | Halkbank | 30 Ocak 2027 Cumartesi | **4 Şubat 2027 Perşembe** | 44 gün | — |
+| **Axess Platinum** | Akbank | 26 Ocak 2027 Salı | **5 Şubat 2027 Cuma** | 45 gün | — |
+| **Bonus Business** | Garanti BBVA | 7 Şubat 2027 Pazar | **12 Şubat 2027 Cuma** | 52 gün | — |
+| **Fix** | QNB | 2 Şubat 2027 Salı | **12 Şubat 2027 Cuma** | 52 gün | — |
+| **GO** | QNB | 3 Şubat 2027 Çarşamba | **15 Şubat 2027 Pazartesi** | 55 gün | ↪️ 13 Şubat: hafta sonu (Cumartesi); 14 Şubat: hafta sonu (Pazar) |
+| **Bonus Dijital** | Garanti BBVA | 6 Şubat 2027 Cumartesi | **16 Şubat 2027 Salı** | 56 gün | — |
+| **Gold** | DenizBank | 7 Şubat 2027 Pazar | **17 Şubat 2027 Çarşamba** | 57 gün | — |
+| **Troy** | İş Bankası | 8 Şubat 2027 Pazartesi | **18 Şubat 2027 Perşembe** | 58 gün | — |
+| **Enpara** | Enpara (QNB) | 12 Şubat 2027 Cuma | **22 Şubat 2027 Pazartesi** | 62 gün | — |
+| **Business** | İş Bankası | 23 Şubat 2027 Salı | **1 Mart 2027 Pazartesi** | 69 gün | ↪️ 28 Şubat: hafta sonu (Pazar) |
+| **Wings Business** | Akbank | 24 Şubat 2027 Çarşamba | **1 Mart 2027 Pazartesi** | 69 gün | ℹ️ Akbank kesim tarihini kaydırıyor; son ödeme ayın 1'i baz alınır (hafta sonu/tatilde sonraki iş günü). Ara sıra uygulamadan doğrula. |
+| **World** | Yapı Kredi | 22 Şubat 2027 Pazartesi | **4 Mart 2027 Perşembe** | 72 gün | — |
+| **Paraf** | Halkbank | 28 Şubat 2027 Pazar | **5 Mart 2027 Cuma** | 73 gün | — |
 <!-- ODEMELER:BITIS -->
